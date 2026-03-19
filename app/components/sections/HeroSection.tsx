@@ -3,7 +3,7 @@ export default function HeroSection() {
     <section className="min-h-screen flex items-center justify-center px-4 py-20 relative">
       <div className="text-center max-w-3xl fade-in-up">
         <h1 className="text-4xl md:text-6xl font-extrabold bg-gradient-to-r from-red-500 via-pink-500 to-rose-500 bg-clip-text text-transparent mb-6 pulse-scale">
-          Happy Valentine's Day
+          My Baby Kuyet
         </h1>
 
         <p className="text-xl md:text-2xl text-rose-700 dark:text-rose-300 mb-4">

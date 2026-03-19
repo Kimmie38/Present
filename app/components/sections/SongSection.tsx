@@ -9,7 +9,7 @@ const songs = [
     artist: "John Legend",
     src: "/music/Song1.mp3",
     emoji: "🎵",
-    memory: "One of Her Favourite that has me thinking of her always."
+    memory: "This song reminds me of the moment I realized I was in love with you, and how I want to give you all of me and love you unconditionally forever."
   },
   {
     title: "Wait For Me",
